@@ -6,10 +6,10 @@ Welcome to the POS-Code-Snipets wiki!
 Looking at permanent CDs
 `SELECT * FROM GSCSSC/GHMIX2 WHERE MIXTYPE = 'C' and MIXECYMD = 20191231`
 
-Count the number of active permanent mix-match codes
+**Count the number of active permanent mix-match codes**
 `SELECT count(*) from gscssC/GHMIX2 WHERE MIXTYPE = 'C' and MIXECYMD = 20191231`
 
-Count coupons for given end date
+**Count coupons for given end date**
 `SELECT count(*) FROM GSCSSC/GHCOUPON WHERE CPEXPCYMD = 20190814`
 
 MixMatch Table
