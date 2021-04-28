@@ -1,8 +1,3 @@
-Welcome to the POS-Code-Snipets wiki!
-
-`= Odbc.Query("dsn=POSTEST", "select * from ghcust where csemail = 'deleppo@comcast.net'")`
-
-
 Looking at permanent CDs
 `SELECT * FROM GSCSSC/GHMIX2 WHERE MIXTYPE = 'C' and MIXECYMD = 20191231`
 
